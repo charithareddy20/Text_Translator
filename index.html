@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Translator & Speech Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="hero">
+        <h1>Text <span>Translator</span></h1>
+        <p class="subtitle">Translate your words and listen in your favourite language</p>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="images/translate.png" class="side-img" alt="Translation illustration">
+
+                <h2>Enter Your Text</h2>
+                <textarea id="inputText"
+                    placeholder="Type something here in English...."></textarea>
+
+                <select id="languageSelect">
+                    <option value="te">Telugu</option>
+                    <option value="hi">Hindi</option>
+                    <option value="ta">Tamil</option>
+                    <option value="kn">Kannada</option>
+                </select>
+
+                <button id="translateBtn">Translate</button>
+            </div>
+
+            <div class="card">
+                <img src="images/listen.png" class="side-img" alt="Listening illustration">
+
+                <h2>Translated Text</h2>
+                <textarea id="translatedText"
+                    placeholder="Your translation will appear here..."
+                    readonly></textarea>
+
+                <button id="listenBtn">
+                   <img src="images/playbutton.png" alt="Play">
+                          Listen</button>
+                <button id="stopBtn" class="stop">Stop</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
